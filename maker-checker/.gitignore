@@ -1,0 +1,11 @@
+node_modules/
+.verification/
+graphify-out/
+.codebase-context/*
+!.codebase-context/memory.json
+.env
+.env.*
+!.env.example
+lintsure-report.*
+__pycache__/
+.venv/

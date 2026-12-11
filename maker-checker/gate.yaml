@@ -1,0 +1,13 @@
+version: 1
+denylist:
+  - "**/.env"
+  - "**/.env.*"
+  - "**/secrets/**"
+  - "**/credentials/**"
+  - "**/auth/**"
+  - "**/migrations/**"
+  - "**/production/**"
+  - "**/package.json"
+  - "**/package-lock.json"
+maxFiles: 4
+autoMergeAllowlist: []

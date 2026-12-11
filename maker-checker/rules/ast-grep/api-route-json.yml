@@ -1,0 +1,9 @@
+id: api-route-json
+language: JavaScript
+severity: error
+message: "Routes must serialize with jsonResponse."
+note: "Import jsonResponse from apps/api/http/response.js and pass the payload to it."
+files:
+  - apps/api/routes/**/*.js
+rule:
+  pattern: JSON.stringify($$$ARGS)

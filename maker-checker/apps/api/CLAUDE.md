@@ -1,0 +1,3 @@
+# API instructions
+
+@AGENTS.md

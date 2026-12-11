@@ -1,0 +1,4 @@
+rules:
+  - note: "Routes use the existing jsonResponse helper."
+  - protect: "apps/api/http/**"
+    say: "Confirm before modifying the shared response contract."

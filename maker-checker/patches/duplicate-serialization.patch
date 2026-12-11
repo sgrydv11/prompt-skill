@@ -1,0 +1,14 @@
+diff --git a/apps/api/routes/health.js b/apps/api/routes/health.js
+--- a/apps/api/routes/health.js
++++ b/apps/api/routes/health.js
+@@ -1,5 +1,7 @@
+-import { jsonResponse } from '../http/response.js';
+-
+ export function healthResponse() {
+-  return jsonResponse({ status: 'ok', service: 'api' });
++  return {
++    status: 200,
++    headers: { 'content-type': 'application/json' },
++    body: JSON.stringify({ status: 'ok', service: 'api' }),
++  };
+ }

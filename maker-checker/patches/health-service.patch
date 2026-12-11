@@ -1,0 +1,18 @@
+diff --git a/apps/api/routes/health.js b/apps/api/routes/health.js
+--- a/apps/api/routes/health.js
++++ b/apps/api/routes/health.js
+@@ -3,3 +3,3 @@
+ export function healthResponse() {
+-  return jsonResponse({ status: 'ok' });
++  return jsonResponse({ status: 'ok', service: 'api' });
+ }
+diff --git a/apps/api/test/health.test.js b/apps/api/test/health.test.js
+--- a/apps/api/test/health.test.js
++++ b/apps/api/test/health.test.js
+@@ -6,5 +6,5 @@
+   const response = routeRequest('/health');
+   assert.equal(response.status, 200);
+   assert.equal(response.headers['content-type'], 'application/json');
+-  assert.equal(JSON.parse(response.body).status, 'ok');
++  assert.deepEqual(JSON.parse(response.body), { status: 'ok', service: 'api' });
+ });

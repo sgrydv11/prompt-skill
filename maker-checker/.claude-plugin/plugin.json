@@ -1,0 +1,6 @@
+{
+  "name": "maker-checker",
+  "version": "1.0.0",
+  "description": "Scoped code changes with a reproducible checker",
+  "skills": "./.agents/skills/"
+}
